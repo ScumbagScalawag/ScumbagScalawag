@@ -1,8 +1,9 @@
 # Hello friend 👋
-My name is Noah. I make stuff. Here's some of my details. 
+My name is Noah. I tinker with a lot different things. 
+Here's a subset of things I don't feel too much imposter syndrome for self-reporting. 
 
 ## ⌨️ Some tech I use: 
-- TypeScript (+ [node.js](https://nodejs.org/en) & [Deno](https://deno.com))
+- TypeScript (+ [node.js](https://nodejs.org/en) & ~~[Deno](https://deno.com)~~ Dern JS ecosystem!)
 - C#
 - Go (+ [htmx](https://htmx.org/))
 - Bash (but usually Go instead, these days)
@@ -25,7 +26,7 @@ Some from my university days:
 
 ## 📫 How to reach me: 
 - Here's my **Email**: noahmcivor@gmail.com
-- I use **Discord** frequently for collaboration: ScumbagScalawag#8575
+- I don't use Discord much any more, but I could be convinced if I needed to collaborate on something. 
 
 ##### Why is your username like that?
 - Well, when I was in highschool, I created my Discord and GitHub profiles to facilitate some light gaming stuff. I treated my Discord and GitHub profiles like as if nobody would ever see them. Now, **technology is the core of what I do**. There is a lot of overlap in the tech I use in my leisure and the tech I use for work. I may change my profile name one day, but for now it stays. 
